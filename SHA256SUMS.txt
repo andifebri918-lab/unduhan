@@ -1,0 +1,6 @@
+359c2e9ba534609076e1add0bb7d26b1ab6a5e32dfab59d5d07eb392b84d6404  Anggarin-Bina-Marga-3.2.0-Windows.zip
+9f18f9c33a8e3a2bebb169118d9d67745ac944021c70436bf42c4c83ff486793  Anggarin-Cipta-Karya-3.2.0-Windows.zip
+b84488f349a872ececca5ffa625aad24e1434224934b4908608cad2f143532ec  Anggarin-ERP-Konstruksi-1.1.0-Windows.zip
+2a71344d3336118251920dd1007a195e420677a97dad6a78935394b59a2c5144  Anggarin-Sumber-Daya-Air-3.2.0-Windows.zip
+2c1370479fc82b2bb521d612f68a13b9a965b3ad5bc6ed23ec625fad796e6b9d  CivII_1.5.0_Windows.zip
+6a56abbe79a7a0182a2b01f30cccab62182748cbb56f45c44917cdc389ed133e  SipilAr_SiMep_1.1.2_Windows.zip
