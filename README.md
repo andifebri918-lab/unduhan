@@ -1,4 +1,4 @@
-# Unduhan — Aplikasi Arsitektur
+# Unduhan — Aplikasi Arsi
 
 Installer resmi aplikasi di **https://aplikasiarsi.my.id**. Repositori ini hanya berisi berkas unduhan (di menu *Releases*),
 tanpa kode sumber. Setiap aplikasi bisa dicoba gratis (versi demo); lisensi dibeli lewat WhatsApp dari halaman aplikasinya.
